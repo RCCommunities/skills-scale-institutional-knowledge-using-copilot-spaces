@@ -1,14 +1,14 @@
 # OctoAcme Project Management Docs
 
-This documentation describes OctoAcme’s lightweight approach to delivering cross-functional product features, services, and integrations. The project lifecycle moves through initiation, planning, iterative execution, release, and retrospective, with an emphasis on customer value, clear ownership, measurable outcomes, and continuous improvement.
+## Overview
 
-## Project management process overview
+OctoAcme manages cross-functional projects through a lightweight lifecycle of initiation, planning, execution, release, and retrospective. Initiation validates the business need, aligns stakeholders, identifies initial risks and resources, and defines measurable success criteria. Planning turns approved work into prioritized backlog items with acceptance criteria, estimates, dependencies, milestones, and a Definition of Done.
 
-OctoAcme begins by validating a business need, identifying stakeholders, defining measurable success criteria, and deciding whether the work is ready to proceed. During planning, the team turns approved work into a prioritized backlog with acceptance criteria, estimates, a Definition of Done, milestones, and identified dependencies and risks. Execution is iterative: work moves across a project board, and progress is supported by team check-ins, demos, pull-request reviews, testing, metrics, and timely blocker escalation.
+During execution, teams use a project board to move work from backlog to ready, in progress, review, QA, and done. Daily standups, weekly delivery syncs, demos, and regular stakeholder updates keep progress and blockers visible. The Project Manager coordinates schedules, risks, dependencies, and communications; the Product Manager defines outcomes and prioritizes work; Developers implement and test features; QA validates quality and acceptance; and stakeholders provide input and approvals.
 
-The Project Manager coordinates delivery, schedules, risks, and communications; the Product Manager defines outcomes, prioritizes work, and measures success; Developers build and test; QA validates quality and acceptance; and stakeholders provide input and approvals. Communication includes standups, weekly delivery and PM–PdM syncs, sprint or milestone demos, stakeholder updates, and clear escalation paths. Quality practices include clear acceptance criteria, small reviewed pull requests, automated tests and linting, security scanning, appropriate integration and end-to-end testing, and smoke tests before and after deployment. Releases require readiness checks and a rollback or mitigation plan. Retrospectives after sprints, releases, milestones, or incidents capture lessons and track improvement actions with owners and timelines.
+Quality assurance is integrated throughout delivery. Teams use small pull requests linked to issues and acceptance criteria, automated tests and linting in CI, security scanning, code review approval, unit and integration tests, and smoke tests for critical flows. Releases require passing CI and security checks, release notes, rollback plans, deployment verification, and stakeholder communication. Retrospectives capture lessons and convert them into prioritized improvement actions with owners and due dates.
 
-## Process documents
+## Process Documents
 
 - [Project Management Overview](octoacme-project-management-overview.md) — principles, lifecycle, roles, key artifacts, and communication cadence.
 - [Project Initiation Guide](octoacme-project-initiation.md) — validates proposals, aligns stakeholders, and establishes initial outcomes and deliverables.
